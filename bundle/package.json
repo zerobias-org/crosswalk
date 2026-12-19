@@ -1,6 +1,6 @@
 {
   "name": "@zerobias-org/crosswalk-bundle",
-  "version": "0.0.29",
+  "version": "0.0.30",
   "description": "All installable crosswalks",
   "author": "team@auditmation.io",
   "license": "ISC",
@@ -50,7 +50,7 @@
     "@zerobias-org/crosswalk-scf-scf-2025_2_1_iso_27002_2022": "3.0.1",
     "@zerobias-org/crosswalk-scf-scf-2025_2_1_iso_42001_2023": "3.0.0",
     "@zerobias-org/crosswalk-scf-scf-2025_2_1_naic_mdl_v1": "3.0.1",
-    "@zerobias-org/crosswalk-scf-scf-2025_2_1_nist_800-171_rev2": "3.0.3",
+    "@zerobias-org/crosswalk-scf-scf-2025_2_1_nist_800-171_rev2": "3.0.4",
     "@zerobias-org/crosswalk-scf-scf-2025_2_1_nist_800-171_rev3": "3.0.3",
     "@zerobias-org/crosswalk-scf-scf-2025_2_1_nist_80053_rev5": "4.0.1",
     "@zerobias-org/crosswalk-scf-scf-2025_2_1_nist_800_161_rev1": "3.0.2",
