@@ -1,7 +1,7 @@
 {
-  "version": "3.0.3",
-  "branch": "build/npmrc-canonical",
-  "sourceHash": "ff5068cae58835243411fb891958b835159413f1644b872a066cfbbb681b2a66",
+  "version": "3.0.3-uat.0",
+  "branch": "fix/nist-800-171r2-pl-8",
+  "sourceHash": "c84914bdc016cc6cb9873292554777941b46f0128db6526b58eaad299fb707b9",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",
@@ -11,7 +11,8 @@
     "testDirect": "passed",
     "testDocker": "passed",
     "testDataloader": "passed",
-    "buildArtifacts": "passed"
+    "buildArtifacts": "passed",
+    "dataloaderExec": "passed"
   },
   "tests": {
       "unit": { "expected": 0, "ran": 0, "status": "skipped" },
