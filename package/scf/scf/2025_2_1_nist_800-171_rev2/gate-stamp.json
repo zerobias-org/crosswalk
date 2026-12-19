@@ -1,6 +1,6 @@
 {
-  "version": "3.0.3-uat.0",
-  "branch": "fix/nist-800-171r2-shrinkwrap",
+  "version": "3.0.3-dev.0",
+  "branch": "dev",
   "sourceHash": "3ab5329b6e26a3dd2c5839bf2d6c47923265802dec9728ae22b4aee15cce1719",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
