@@ -1090,17 +1090,17 @@ elements:
     relationshipType: intersects
     strengthOfRelationship: 5
   - id: 5bf0861b-57fc-4b09-ba07-a3212481efd0
-    sourceElement: NFO–PL-8
+    sourceElement: NFO - PL-8
     targetElement: CLD-01
     relationshipType: subset_of
     strengthOfRelationship: 8
   - id: 2c6371a7-14fb-4e81-828a-c3a9e4913fae
-    sourceElement: NFO–PL-8
+    sourceElement: NFO - PL-8
     targetElement: CLD-02
     relationshipType: intersects
     strengthOfRelationship: 5
   - id: f1dee733-7237-4193-ae84-8089873be0e2
-    sourceElement: NFO–PL-8
+    sourceElement: NFO - PL-8
     targetElement: CLD-03
     relationshipType: intersects
     strengthOfRelationship: 5
