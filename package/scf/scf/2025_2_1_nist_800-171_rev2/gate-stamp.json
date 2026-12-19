@@ -1,7 +1,7 @@
 {
   "version": "3.0.3-uat.0",
-  "branch": "fix/nist-800-171r2-pl-8",
-  "sourceHash": "dc098dde55ba575ae8f1425a3484cfb5e6ad00025e38b9bffaf461ad1898ff6b",
+  "branch": "fix/nist-800-171r2-shrinkwrap",
+  "sourceHash": "3ab5329b6e26a3dd2c5839bf2d6c47923265802dec9728ae22b4aee15cce1719",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",
